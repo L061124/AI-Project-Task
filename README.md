@@ -63,7 +63,7 @@ AI-Project/
 ├── app/
 │   └── app.py                # Streamlit 应用入口
 ├── models/
-│   └── best_model.pth        # 最佳权重（体积大，经 Release 或压缩包提供，不随仓库提交）
+│   └── best_model.pth        # 最佳权重，从 Release 下载（见第 7 节，不随仓库提交）
 ├── notebooks/
 │   └── train.py              # 训练脚本（含分层划分、评估、混淆矩阵输出）
 ├── data/
@@ -106,13 +106,21 @@ pip install -r requirements.txt
 # 1) 安装依赖
 pip install -r requirements.txt
 
-# 2) 训练（生成 models/best_model.pth；CPU 约 16 分钟。若已下载权重可跳过）
+# 2) 下载预训练权重（42.7 MB），放到 models/ 目录
+#    https://github.com/L061124/AI-Project-Task/releases/download/v1.0/best_model.pth
+#    已有权重可跳过第 3 步；没有权重也可直接训练生成
+
+# 3) 训练（可选，CPU 约 16 分钟，会覆盖 models/best_model.pth）
 python notebooks/train.py
 
-# 3) 启动 Web 应用（在项目根目录执行）
+# 4) 启动 Web 应用（在项目根目录执行）
 streamlit run app/app.py
 ```
 
+预训练权重下载地址（GitHub Release v1.0）：
+<https://github.com/L061124/AI-Project-Task/releases/download/v1.0/best_model.pth>
+
+下载后应位于 `models/best_model.pth`（约 42.7 MB，对应测试集准确率 89.95%）。
 训练完成后会在 `models/` 生成 `best_model.pth`，在 `outputs/` 生成 `metrics.txt` 与 `confusion_matrix.png`。
 脚本使用基于文件位置的绝对路径，从任意目录执行均可正常运行。
 
