@@ -117,13 +117,20 @@ streamlit run app/app.py
 
 ## 8. 效果展示
 
-应用界面（上传图片后点击「开始识别」，返回类别与置信度）：
+> 说明：Markdown 不支持直接粘贴图片，只通过「相对路径」引用仓库内的图片文件。
+> 图片已存放在仓库中；若编辑器预览不显示，可直接点击下面的链接打开原图。
+
+**应用界面**（上传图片后点击「开始识别」，返回类别与置信度）：
 
 ![应用界面](docs/app_demo.png)
 
-测试集混淆矩阵（`outputs/confusion_matrix.png`）：
+点击查看原图：[docs/app_demo.png](docs/app_demo.png)
 
-![混淆矩阵](outputs/confusion_matrix.png)
+**测试集混淆矩阵**（378 张测试样本，准确率 89.95%）：
+
+![测试集混淆矩阵](outputs/confusion_matrix.png)
+
+点击查看原图：[outputs/confusion_matrix.png](outputs/confusion_matrix.png)
 
 ## 9. 项目成员与分工
 
