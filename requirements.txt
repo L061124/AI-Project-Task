@@ -1,0 +1,9 @@
+# 直接依赖（版本与本项目验证过的环境一致）
+torch==2.15.0
+torchvision==0.29.2
+streamlit==1.67.0
+matplotlib==3.11.2
+Pillow==13.0.0
+tqdm==4.70.1
+
+# 说明：numpy / pandas / pyarrow 等由 torch、streamlit 及 matplotlib 自动安装

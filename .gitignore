@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# 数据集（体积大，按 README 第 6 节自行下载）
+data/
+
+# 模型权重（体积大，经 Release 或压缩包提供）
+*.pth
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store

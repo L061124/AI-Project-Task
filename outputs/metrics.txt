@@ -1,0 +1,14 @@
+seed=42  lr=0.0001  batch=32  epochs=15  val_ratio=0.15  test_ratio=0.15
+split from data/train (data/test 因与训练集重复已弃用)
+train=1765  val=378  test=378
+best_epoch=10  best_val_acc=0.9286  test_acc=0.8995  macro_f1=0.8830
+
+class        precision   recall     f1  support
+cardboard        0.948    0.917  0.932       60
+glass            0.873    0.920  0.896       75
+metal            0.885    0.885  0.885       61
+paper            0.942    0.910  0.926       89
+plastic          0.890    0.903  0.897       72
+trash            0.762    0.762  0.762       21
+-----------------------------------------------
+macro avg                        0.883      378
